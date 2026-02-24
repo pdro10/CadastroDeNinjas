@@ -1,7 +1,7 @@
-package dev.pdroninja.springbootcursofiasco.controller;
+package dev.pdroninja.springbootcursofiasco.ninja.controller;
 
 
-import dev.pdroninja.springbootcursofiasco.model.Ninja;
+import dev.pdroninja.springbootcursofiasco.ninja.model.Ninja;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

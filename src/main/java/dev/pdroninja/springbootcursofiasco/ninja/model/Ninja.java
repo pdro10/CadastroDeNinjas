@@ -1,6 +1,8 @@
-package dev.pdroninja.springbootcursofiasco.model;
+package dev.pdroninja.springbootcursofiasco.ninja.model;
 
+import dev.pdroninja.springbootcursofiasco.missoes.model.Missoes;
 import jakarta.persistence.*;
+
 
 @Entity // transforma uma classe em uma entidade do BD
 @Table(name = "tb_cadastro")
@@ -12,6 +14,9 @@ public class Ninja {
     private String name;
     private String email;
     private Integer idade; // eu  ja tinha colocado como privados porem criei um comentario pra utilizar o git amend
+    @ManyToOne
+    @JoinColumn(name = "missoes_id")
+    private Missoes missoes;
 
     public Ninja() {
     }
